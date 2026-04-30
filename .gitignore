@@ -1,0 +1,26 @@
+# Ambiente Virtual (Pastas de bibliotecas instaladas localmente)
+.venv/
+venv/
+env/
+bin/
+lib/
+share/
+
+# Configurações de Editor (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+.DS_Store
+
+# Cache do Python (Arquivos gerados automaticamente ao rodar o bot)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de Dados (Opcional: se você não quiser subir seus CSVs com as cartas)
+# cartas_pretas.csv
+# cartas_brancas.csv
+
+# ARQUIVO MAIS IMPORTANTE: Segredos e Variáveis de Ambiente
+.env
+token.txt
