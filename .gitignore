@@ -24,3 +24,6 @@ __pycache__/
 # ARQUIVO MAIS IMPORTANTE: Segredos e Variáveis de Ambiente
 .env
 token.txt
+
+main.py
+templates/
